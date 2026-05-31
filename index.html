@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MANGO — The Only One</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-black text-[#F5EDE3] overflow-x-hidden">
+
+  <!-- FIXED FULL-SCREEN ANIMATION BACKGROUND -->
+  <canvas id="global-canvas" style="position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:-2;"></canvas>
+
+  <!-- Refined readability layer (kept minimal for premium feel) -->
+  <div class="fixed inset-0 z-0 readability-layer pointer-events-none"></div>
+
+  <!-- Scroll-based light dulling overlay (becomes active after first quote) -->
+  <div id="dulling-overlay" class="fixed inset-0 z-[-1] bg-black pointer-events-none" style="opacity: 0;"></div>
+
+  <!-- HERO -->
+  <section class="relative min-h-[88dvh] md:min-h-screen flex items-center justify-center z-10">
+    <div class="max-w-3xl mx-auto px-6 text-center pt-16 md:pt-32">
+      <p class="text-white text-base tracking-[3px] mb-4 font-semibold">MEDITATIONS ON A COLD CUP</p>
+      <h1 class="text-[52px] leading-[0.95] sm:text-6xl md:text-8xl tracking-[-0.04em] text-white text-overlay mb-6 uppercase font-black" style="font-family: 'Copper BT', system-ui, sans-serif; font-weight: 900;">
+        THE SHAKE IS HERE.<br>BE HERE WITH IT.
+      </h1>
+
+      <!-- Scroll down prompt, just below the quote -->
+      <div class="mt-8 md:mt-10 text-center">
+        <div class="text-white text-sm tracking-[3px] uppercase mb-1 font-semibold">Scroll down</div>
+        <div class="w-px h-6 bg-white mx-auto"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ON PRESENCE (Left on desktop) -->
+  <section class="relative min-h-[85vh] md:min-h-[100vh] flex items-center z-10">
+    <div class="max-w-2xl md:mr-auto px-6">
+      <p class="text-white/70 text-sm tracking-[3px] mb-4">ON PRESENCE</p>
+      <blockquote class="font-serif text-3xl sm:text-4xl md:text-5xl leading-tight tracking-tight text-white text-overlay mb-8">
+        “Do every act of your life as though it were your last.”
+      </blockquote>
+      <p class="text-white/70 font-semibold">— Marcus Aurelius</p>
+      <p class="mt-8 text-lg sm:text-xl font-semibold text-white/80 leading-relaxed">
+        The only time we truly live is in the present. The past is gone and the future is not yet here. Everything meaningful happens only in this moment.
+      </p>
+    </div>
+  </section>
+
+  <!-- ON SIMPLE PLEASURE (Right on desktop) -->
+  <section class="relative min-h-[85vh] md:min-h-[100vh] flex items-center z-10">
+    <div class="max-w-2xl md:ml-auto px-6">
+      <p class="text-white/70 text-sm tracking-[3px] mb-4">ON SIMPLE PLEASURE</p>
+      <blockquote class="font-serif text-3xl sm:text-4xl md:text-5xl leading-tight tracking-tight text-white text-overlay mb-8">
+        “He is richest who is content with the least.”
+      </blockquote>
+      <p class="text-white/70 font-semibold">— Socrates</p>
+      <p class="mt-8 text-lg sm:text-xl font-semibold text-white/80 leading-relaxed">
+        True richness comes from needing very little. A person who finds satisfaction in simple things possesses more real wealth than one who constantly desires more.
+      </p>
+    </div>
+  </section>
+
+  <!-- ON IMPERMANENCE (Left on desktop) -->
+  <section class="relative min-h-[85vh] md:min-h-[100vh] flex items-center z-10">
+    <div class="max-w-2xl md:mr-auto px-6">
+      <p class="text-white/70 text-sm tracking-[3px] mb-4">ON IMPERMANENCE</p>
+      <blockquote class="font-serif text-3xl sm:text-4xl md:text-5xl leading-tight tracking-tight text-white text-overlay mb-8">
+        “Nothing endures but change.”
+      </blockquote>
+      <p class="text-white/70 font-semibold">— Heraclitus</p>
+      <p class="mt-8 text-lg sm:text-xl font-semibold text-white/80 leading-relaxed">
+        Change is the fundamental nature of existence. Nothing stays the same forever. Recognizing and accepting this truth is essential to living wisely.
+      </p>
+    </div>
+  </section>
+
+  <!-- ON BEING PRESENT (Right on desktop) -->
+  <section class="relative min-h-[85vh] md:min-h-[100vh] flex items-center z-10">
+    <div class="max-w-2xl md:ml-auto px-6">
+      <p class="text-white/70 text-sm tracking-[3px] mb-4">ON BEING PRESENT</p>
+      <blockquote class="font-serif text-3xl sm:text-4xl md:text-5xl leading-tight tracking-tight text-white text-overlay mb-8">
+        “You must live in the present, launch yourself on every wave, find your eternity in each moment.”
+      </blockquote>
+      <p class="text-white/70 font-semibold">— Henry David Thoreau</p>
+      <p class="mt-8 text-lg sm:text-xl font-semibold text-white/80 leading-relaxed">
+        We should fully immerse ourselves in the current moment rather than living distracted by past regrets or future anxieties. Real living happens when we are completely engaged with what is happening right now.
+      </p>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="relative min-h-[70vh] flex items-center justify-center z-10">
+    <div class="max-w-xl mx-auto px-6 text-center">
+      <p class="text-4xl md:text-5xl leading-tight tracking-tight text-white text-overlay" style="font-family: 'Copper BT', system-ui, sans-serif; font-weight: 700;">
+        It is not length of life, but depth of life.<br>Meaning is found in how fully we experience each moment.
+      </p>
+    </div>
+  </section>
+
+  <!-- Final button at the very end, after all quotes -->
+  <div class="relative z-10 flex justify-center pb-10 md:pb-12 px-6">
+    <a href="https://youtu.be/QDia3e12czc?si=uGdGEM4v9M8bHIV-" target="_blank"
+       class="inline-block w-full max-w-xs text-center px-8 py-4 md:py-3.5 bg-white text-black hover:bg-white/90 transition-colors text-sm md:text-xs tracking-[3px] uppercase font-semibold rounded">
+      Watch the Truth
+    </a>
+  </div>
+
+  <!-- Made by Aryan 😼 -->
+  <footer class="relative py-16 flex items-center justify-center z-10">
+    <div class="text-center px-6">
+      <p class="text-white/70 text-lg">Made by Aryan 😼</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
